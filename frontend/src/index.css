@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-primary: #F4F7FE;
+  --bg-secondary: #FFFFFF;
+  --text-primary: #1B2559;
+  --text-secondary: #A3AED0;
+  --accent-primary: #4318FF;
+  --accent-hover: #3311DB;
+  --success: #01B574;
+  --warning: #FFB547;
+  --danger: #EE5D50;
+  --sidebar-bg: #FFFFFF;
+  --sidebar-text: #A3AED0;
+  --sidebar-hover: #F4F7FE;
+  --card-shadow: 0px 18px 40px rgba(112, 144, 176, 0.12);
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 1);
+}
+
+/* Beautiful dynamic background pattern */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; width: 100vw; height: 100vh;
+  background: radial-gradient(circle at top right, rgba(67, 24, 255, 0.05), transparent 40%),
+              radial-gradient(circle at bottom left, rgba(1, 181, 116, 0.05), transparent 40%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Animations */
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slide-down {
+  animation: slideDown 0.3s ease forwards;
+}
